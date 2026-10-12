@@ -19,7 +19,7 @@
   function setLanguage(language) {
     const chinese = language === 'zh';
     root.lang = chinese ? 'zh-CN' : 'en';
-    document.title = chinese ? 'Lifan Jiang | 浙江大学' : 'Lifan Jiang | Zhejiang University';
+    document.title = chinese ? root.dataset.titleZh : root.dataset.titleEn;
     document.querySelectorAll('[data-language]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
     search.placeholder = chinese ? '搜索论文' : 'Search papers';
     search.setAttribute('aria-label', chinese ? '搜索论文' : 'Search papers');

@@ -1,0 +1,321 @@
+{
+  "name": "Lifan Jiang",
+  "email": "lifanjiang@zju.edu.cn",
+  "github": "https://github.com/Tankowa",
+  "portrait": "assets/portrait.jpg",
+  "updated": {
+    "en": "October 2026",
+    "zh": "2026 年 10 月"
+  },
+  "role": {
+    "en": "Ph.D. Student · Zhejiang University",
+    "zh": "浙江大学 · 博士研究生"
+  },
+  "affiliation": {
+    "en": "College of Computer Science and Technology",
+    "zh": "计算机科学与技术学院"
+  },
+  "bio": {
+    "en": "I am a Ph.D. student at the College of Computer Science and Technology, Zhejiang University, where I started my doctoral studies in 2025. My research focuses on diffusion models, world models, and controllable image and video generation.",
+    "zh": "我于 2025 年开始在浙江大学计算机科学与技术学院攻读博士学位。我的研究聚焦于扩散模型、世界模型，以及可控图像与视频生成。"
+  },
+  "research": {
+    "en": "I work on efficient, structure-preserving image editing, identity-consistent video customization, and persistent geometric worlds for video generation. My industry research experience includes Ant Group and Darwin Intelligence.",
+    "zh": "我关注高效且保持结构的图像编辑、身份一致的视频定制，以及面向视频生成的持久几何世界构建。我曾在蚂蚁集团和达迩文开展研究与项目工作。"
+  },
+  "interests": [
+    {
+      "en": "Diffusion Models",
+      "zh": "扩散模型"
+    },
+    {
+      "en": "World Models",
+      "zh": "世界模型"
+    },
+    {
+      "en": "Image & Video Generation",
+      "zh": "图像与视频生成"
+    }
+  ],
+  "publications": [
+    {
+      "id": "snr-edit",
+      "title": "SNR-Edit: Structure-Aware Noise Rectification for Inversion-Free Flow-Based Editing",
+      "venue": "ACM MM 2026",
+      "status": "accepted",
+      "authors": [
+        "Lifan Jiang",
+        "Boxi Wu",
+        "Yuhang Pei",
+        "Tianrun Wu",
+        "Yongyuan Chen",
+        "Yan Zhao",
+        "Shiyu Yu",
+        "Deng Cai"
+      ],
+      "equal": [],
+      "summary": {
+        "en": "Structure-aware noise rectification anchors generative flows for training-free image editing while preserving the original spatial layout.",
+        "zh": "通过结构感知噪声校正，为无需训练、无需反演的图像编辑提供几何约束，保持原图空间布局。"
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2601.19180"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Tankowa/SNR-Edit-Accepted-by-ACM-MM-2026"
+        }
+      ],
+      "ranking": "CCF-A",
+      "figure": "assets/papers/snr-edit-pipeline.webp",
+      "figure_label": {
+        "en": "Method pipeline · Figure 3",
+        "zh": "方法流程图 · 图 3"
+      }
+    },
+    {
+      "id": "magicid",
+      "title": "MagicID: Hybrid Preference Optimization for ID-Consistent and Dynamic-Preserved Video Customization",
+      "venue": "ICCV 2025",
+      "status": "published",
+      "authors": [
+        "Hengjia Li",
+        "Lifan Jiang",
+        "Xi Xiao",
+        "Tianyang Wang",
+        "Hongwei Yi",
+        "Boxi Wu",
+        "Deng Cai"
+      ],
+      "equal": [
+        "Hengjia Li",
+        "Lifan Jiang",
+        "Xi Xiao"
+      ],
+      "summary": {
+        "en": "Hybrid preference optimization preserves subject identity and natural motion in personalized video generation.",
+        "zh": "利用混合偏好优化，在个性化视频生成中兼顾人物身份一致性与自然运动。"
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2503.12689"
+        },
+        {
+          "label": "Project",
+          "url": "https://echopluto.github.io/MagicID-project/"
+        }
+      ],
+      "ranking": "CCF-A",
+      "figure": "assets/papers/magicid-pipeline.webp",
+      "figure_label": {
+        "en": "Preference construction · Figure 3",
+        "zh": "偏好数据构建流程 · 图 3"
+      }
+    },
+    {
+      "id": "vidsketch",
+      "title": "VidSketch: Hand-drawn Sketch-Driven Video Generation with Diffusion Control",
+      "venue": "Neural Networks 2026",
+      "status": "published",
+      "authors": [
+        "Lifan Jiang",
+        "Shuang Chen",
+        "Boxi Wu",
+        "Xiaotong Guan",
+        "Jiahui Zhang"
+      ],
+      "equal": [
+        "Lifan Jiang",
+        "Shuang Chen"
+      ],
+      "summary": {
+        "en": "Sketch-guided diffusion turns sparse hand-drawn sketches and text into coherent videos, with guidance adapted to drawing abstraction levels.",
+        "zh": "将稀疏手绘草图和文本转化为连贯视频，并根据草图抽象程度自适应调整生成引导。"
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2502.01101"
+        },
+        {
+          "label": "Project",
+          "url": "https://csfufu.github.io/vid_sketch/"
+        }
+      ],
+      "ranking": "JCR Q1",
+      "figure": "assets/papers/vidsketch-pipeline.webp",
+      "figure_label": {
+        "en": "Training & inference · Figure 3",
+        "zh": "训练与推理流程 · 图 3"
+      }
+    },
+    {
+      "id": "consistencytrack",
+      "title": "ConsistencyTrack: A Robust Multi-Object Tracker with a Generation Strategy of Consistency Model",
+      "venue": "Pattern Recognition 2026",
+      "status": "published",
+      "authors": [
+        "Lifan Jiang",
+        "Zhihui Wang",
+        "Siqi Yin",
+        "Guangxiao Ma",
+        "Peng Zhang",
+        "Boxi Wu"
+      ],
+      "equal": [],
+      "summary": {
+        "en": "Consistency-model denoising unifies detection and association for robust, efficient multi-object tracking.",
+        "zh": "以一致性模型去噪统一目标检测与关联，实现鲁棒、高效的多目标跟踪。"
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1016/j.patcog.2025.112225"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Tankowa/ConsistencyTrack"
+        }
+      ],
+      "ranking": "JCR Q1"
+    },
+    {
+      "id": "worldweave",
+      "title": "WorldWeave: Growing Persistent Geometric Worlds for Video Generation",
+      "venue": "ICLR 2027",
+      "status": "review",
+      "authors": [],
+      "equal": [],
+      "summary": {
+        "en": "An expandable 3D world combines diffusion-based terrain completion and agent-guided planning, preserving geometric memory across camera trajectories and revisits.",
+        "zh": "结合扩散式地形补全与智能体规划构建可扩展三维世界，在不同相机轨迹与重复访问中保持几何记忆。"
+      },
+      "links": []
+    },
+    {
+      "id": "one-evaluation",
+      "title": "One Evaluation Is Enough: Inversion-Free Image Editing with Trajectory Correction",
+      "venue": "ICLR 2027",
+      "status": "review",
+      "authors": [],
+      "equal": [],
+      "summary": {
+        "en": "Endpoint-Calibrated Transport enables training-free, inversion-free editing with one noise level, one batched denoiser evaluation, and one latent update.",
+        "zh": "端点校准传输仅用一个噪声水平、一次批量去噪评估和一次潜变量更新，实现无需训练与反演的图像编辑。"
+      },
+      "links": [],
+      "figure": "assets/papers/one-evaluation-pipeline.webp",
+      "figure_label": {
+        "en": "Editing dynamics · Figure 2",
+        "zh": "编辑原理图 · 图 2"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "organization": {
+        "en": "Darwin Intelligence",
+        "zh": "达迩文"
+      },
+      "dates": {
+        "en": "Nov 2025–Mar 2026 · Aug 2026–Present",
+        "zh": "2025.11–2026.03 · 2026.08–至今"
+      },
+      "role": {
+        "en": "Research Intern & Primary Project Lead",
+        "zh": "研究实习生 / 项目主要负责人"
+      },
+      "title": {
+        "en": "Persistent worlds for generative video",
+        "zh": "面向生成式视频的持久世界构建"
+      },
+      "description": {
+        "en": "Led the World Model Team's development of WorldWeave: diffusion-based terrain outpainting, agent-guided hierarchical planning, geometry compilation, and camera queries. The framework supports continual scene expansion while preserving previously committed world structure.",
+        "zh": "负责世界模型团队的 WorldWeave 框架研发，结合扩散式地形外绘、智能体分层规划、几何编译与相机查询，支持持续扩展场景并保留已构建的世界结构。"
+      },
+      "tags": [
+        "World models",
+        "3D geometry",
+        "Video generation"
+      ]
+    },
+    {
+      "organization": {
+        "en": "Ant Group",
+        "zh": "蚂蚁集团"
+      },
+      "dates": {
+        "en": "Apr–Aug 2026",
+        "zh": "2026.04–2026.08"
+      },
+      "role": {
+        "en": "Research Intern · Alipay Content Generation Team",
+        "zh": "研究实习生 · 支付宝内容生成团队"
+      },
+      "title": {
+        "en": "Digital humans & efficient audio-video generation",
+        "zh": "电商数字人与高效音视频生成"
+      },
+      "description": {
+        "en": "Researched e-commerce digital-human generation. Developed DualCast with product and presenter image conditioning, and CAVC, a training-free audio-visual caching strategy that accelerates generation while maintaining audio quality and cross-modal alignment.",
+        "zh": "开展电商数字人生成研究：研发以商品与人物图像为条件的 DualCast，以及无需训练的音视频缓存策略 CAVC，在保持音频质量与跨模态对齐的同时提升生成效率。"
+      },
+      "tags": [
+        "Digital humans",
+        "Diffusion Transformers",
+        "Audio-video generation"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "dates": "2025–Present",
+      "dates_zh": "2025–至今",
+      "school": {
+        "en": "Zhejiang University",
+        "zh": "浙江大学"
+      },
+      "degree": {
+        "en": "Ph.D. · College of Computer Science and Technology",
+        "zh": "博士在读 · 计算机科学与技术学院"
+      }
+    },
+    {
+      "dates": "2024–2025",
+      "dates_zh": "2024–2025",
+      "school": {
+        "en": "Zhejiang University",
+        "zh": "浙江大学"
+      },
+      "degree": {
+        "en": "Master's studies in Artificial Intelligence · Transitioned to Ph.D. in 2025",
+        "zh": "人工智能硕士阶段学习 · 2025 年转入博士阶段"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "en": "National Scholarship",
+      "zh": "国家奖学金"
+    },
+    {
+      "en": "Provincial Outstanding Student Leader",
+      "zh": "省级优秀学生干部"
+    },
+    {
+      "en": "University Merit Student",
+      "zh": "校级三好学生"
+    },
+    {
+      "en": "Five-Excellence Graduate Student",
+      "zh": "五好研究生"
+    },
+    {
+      "en": "Outstanding Graduate Student",
+      "zh": "优秀研究生"
+    }
+  ]
+}

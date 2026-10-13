@@ -16,12 +16,12 @@ python -m http.server 8000
 
 ## 发布到 GitHub Pages（网页上传方式）
 
-1. 登录 GitHub 的 **Tankowa** 账号，新建公开仓库 **Tankowa.github.io**。如果这个仓库已经存在，使用现有仓库。
+1. 登录 GitHub 的 **JiangLifan-zju** 账号，新建公开仓库 **JiangLifan-zju.github.io**。如果这个仓库已经存在，使用现有仓库。
 2. 在仓库中选择 **Add file → Upload files**。
-3. 上传本文件夹中的文件与 `assets` 文件夹，确保 **index.html 位于仓库根目录**，不要把外层 `Tankowa.github.io` 文件夹整体作为子目录上传。请检查 `assets/portrait.jpg` 以及 `assets/papers/` 下的六张图片均已上传。
+3. 上传本文件夹中的文件与 `assets` 文件夹，确保 **index.html 位于仓库根目录**，不要把外层 `JiangLifan-zju.github.io` 文件夹整体作为子目录上传。请检查 `assets/portrait.jpg` 以及 `assets/papers/` 下的六张图片均已上传。
 4. 进入 **Settings → Pages**，在 **Build and deployment** 中将 Source 设置为 **Deploy from a branch**。
 5. Branch 选择 **main**，文件夹选择 **/(root)**，点击 **Save**。
-6. 等待 GitHub 显示部署成功；网站地址为 **https://tankowa.github.io/**。可在仓库 **Actions** 中查看部署状态。
+6. 等待 GitHub 显示部署成功；网站地址为 **https://jianglifan-zju.github.io/**。可在仓库 **Actions** 中查看部署状态。
 
 如果网页上传时没有包含隐藏文件 `.nojekyll`，可以在 GitHub 中用 **Add file → Create new file** 新建一个内容为空的 `.nojekyll` 文件并提交。
 

@@ -1,7 +1,7 @@
 {
   "name": "Lifan Jiang",
   "email": "lifanjiang@zju.edu.cn",
-  "github": "https://github.com/Tankowa",
+  "github": "https://github.com/JiangLifan-zju",
   "portrait": "assets/portrait.jpg",
   "updated": {
     "en": "October 2026",
@@ -65,7 +65,7 @@
         },
         {
           "label": "Code",
-          "url": "https://github.com/Tankowa/SNR-Edit-Accepted-by-ACM-MM-2026"
+          "url": "https://github.com/JiangLifan-zju/SNR-Edit-Accepted-by-ACM-MM-2026"
         }
       ],
       "ranking": "CCF-A",
@@ -177,7 +177,7 @@
         },
         {
           "label": "Code",
-          "url": "https://github.com/Tankowa/ConsistencyTrack"
+          "url": "https://github.com/JiangLifan-zju/ConsistencyTrack"
         }
       ],
       "ranking": "JCR Q1"

@@ -21,3 +21,5 @@
 @media(max-width:900px){.header-inner{flex-wrap:wrap;gap:7px;padding:12px 0}.header-controls{width:100%;justify-content:space-between}}
 
 .authors a{color:inherit}.authors a:hover{color:var(--green)}
+
+.education-advisor{margin-top:5px}.timeline .education-advisor{color:var(--green)}.contribution{color:var(--green);background:#f4f7f5}

@@ -16,12 +16,12 @@
     "zh": "计算机科学与技术学院"
   },
   "bio": {
-    "en": "I am a Ph.D. student at the College of Computer Science and Technology, Zhejiang University, where I started my doctoral studies in 2025. My research focuses on diffusion models, world models, and controllable image and video generation.",
-    "zh": "我于 2025 年开始在浙江大学计算机科学与技术学院攻读博士学位。我的研究聚焦于扩散模型、世界模型，以及可控图像与视频生成。"
+    "en": "I am a Ph.D. student at the College of Computer Science and Technology, Zhejiang University, advised by Deng Cai. I started my doctoral studies in 2025. My research focuses on diffusion models, world models, and controllable image and video generation.",
+    "zh": "我于 2025 年开始在浙江大学计算机科学与技术学院攻读博士学位，导师为 Deng Cai。我的研究聚焦于扩散模型、世界模型，以及可控图像与视频生成。"
   },
   "research": {
     "en": "I work on efficient, structure-preserving image editing, identity-consistent video customization, and persistent geometric worlds for video generation. My industry research experience includes Ant Group and Darwin Intelligence.",
-    "zh": "我关注高效且保持结构的图像编辑、身份一致的视频定制，以及面向视频生成的持久几何世界构建。我曾在蚂蚁集团和达迩文开展研究与项目工作。"
+    "zh": "我关注高效且保持结构的图像编辑、身份一致的视频定制，以及面向视频生成的持久几何世界构建。我在蚂蚁集团和达迩文开展研究与项目工作。"
   },
   "interests": [
     {
@@ -127,10 +127,7 @@
         "Xiaotong Guan",
         "Jiahui Zhang"
       ],
-      "equal": [
-        "Lifan Jiang",
-        "Shuang Chen"
-      ],
+      "equal": [],
       "summary": {
         "en": "Sketch-guided diffusion turns sparse hand-drawn sketches and text into coherent videos, with guidance adapted to drawing abstraction levels.",
         "zh": "将稀疏手绘草图和文本转化为连贯视频，并根据草图抽象程度自适应调整生成引导。"
@@ -150,6 +147,10 @@
       "figure_label": {
         "en": "Training & inference · Figure 3",
         "zh": "训练与推理流程 · 图 3"
+      },
+      "contribution": {
+        "en": "Sole first author",
+        "zh": "独立第一作者"
       }
     },
     {
@@ -187,30 +188,77 @@
       "title": "WorldWeave: Growing Persistent Geometric Worlds for Video Generation",
       "venue": "ICLR 2027",
       "status": "review",
-      "authors": [],
-      "equal": [],
+      "authors": [
+        "Yifan Huang",
+        "Lifan Jiang",
+        "Qingyue Hao",
+        "Cheng Chen",
+        "Boxi Wu",
+        "Xiaoxue Ren",
+        "Xiaofei He",
+        "Dehai Zhao"
+      ],
+      "equal": [
+        "Lifan Jiang"
+      ],
       "summary": {
         "en": "An expandable 3D world combines diffusion-based terrain completion and agent-guided planning, preserving geometric memory across camera trajectories and revisits.",
         "zh": "结合扩散式地形补全与智能体规划构建可扩展三维世界，在不同相机轨迹与重复访问中保持几何记忆。"
       },
-      "links": []
+      "links": [],
+      "author_profiles": {
+        "Yifan Huang": "https://openreview.net/profile?id=~Huang_Yifan1",
+        "Lifan Jiang": "https://openreview.net/profile?id=~Lifan_Jiang1",
+        "Qingyue Hao": "https://openreview.net/profile?id=~Qingyue_Hao1",
+        "Cheng Chen": "https://openreview.net/profile?id=~Cheng_Chen78",
+        "Boxi Wu": "https://openreview.net/profile?id=~Boxi_Wu1",
+        "Xiaoxue Ren": "https://openreview.net/profile?id=~Xiaoxue_Ren1",
+        "Xiaofei He": "https://openreview.net/profile?id=~Xiaofei_He2",
+        "Dehai Zhao": "https://openreview.net/profile?id=~Dehai_Zhao2"
+      }
     },
     {
       "id": "one-evaluation",
       "title": "One Evaluation Is Enough: Inversion-Free Image Editing with Trajectory Correction",
       "venue": "ICLR 2027",
       "status": "review",
-      "authors": [],
+      "authors": [
+        "Lifan Jiang",
+        "Taiyang Chen",
+        "Senlin cheng",
+        "Bolei Xu",
+        "XIAOBO LI",
+        "Can Ye",
+        "Dehai Zhao",
+        "Deng Cai",
+        "Boxi Wu"
+      ],
       "equal": [],
       "summary": {
         "en": "Endpoint-Calibrated Transport enables training-free, inversion-free editing with one noise level, one batched denoiser evaluation, and one latent update.",
         "zh": "端点校准传输仅用一个噪声水平、一次批量去噪评估和一次潜变量更新，实现无需训练与反演的图像编辑。"
       },
-      "links": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://openreview.net/forum?id=SX87eUtttv"
+        }
+      ],
       "figure": "assets/papers/one-evaluation-pipeline.webp",
       "figure_label": {
         "en": "Editing dynamics · Figure 2",
         "zh": "编辑原理图 · 图 2"
+      },
+      "author_profiles": {
+        "Lifan Jiang": "https://openreview.net/profile?id=~Lifan_Jiang1",
+        "Taiyang Chen": "https://openreview.net/profile?id=~Taiyang_Chen1",
+        "Senlin cheng": "https://openreview.net/profile?id=~Senlin_cheng1",
+        "Bolei Xu": "https://openreview.net/profile?id=~Bolei_Xu2",
+        "XIAOBO LI": "https://openreview.net/profile?id=~XIAOBO_LI4",
+        "Can Ye": "https://openreview.net/profile?id=~Can_Ye1",
+        "Dehai Zhao": "https://openreview.net/profile?id=~Dehai_Zhao2",
+        "Deng Cai": "https://openreview.net/profile?id=~Deng_Cai4",
+        "Boxi Wu": "https://openreview.net/profile?id=~Boxi_Wu1"
       }
     }
   ],
@@ -248,8 +296,8 @@
         "zh": "蚂蚁集团"
       },
       "dates": {
-        "en": "Apr–Aug 2026",
-        "zh": "2026.04–2026.08"
+        "en": "Apr 2026–Present",
+        "zh": "2026.04–至今"
       },
       "role": {
         "en": "Research Intern · Alipay Content Generation Team",
@@ -272,6 +320,22 @@
   ],
   "education": [
     {
+      "dates": "Mar 2027 (planned)",
+      "dates_zh": "2027.03（计划）",
+      "school": {
+        "en": "Nanyang Technological University, Singapore",
+        "zh": "南洋理工大学（新加坡）"
+      },
+      "degree": {
+        "en": "Incoming Visiting Ph.D. Student · College of Computing and Data Science",
+        "zh": "访问博士（计划）· 计算与数据科学学院"
+      },
+      "advisor": {
+        "en": "Host supervisor: Dacheng Tao",
+        "zh": "访问导师：Dacheng Tao"
+      }
+    },
+    {
       "dates": "2025–Present",
       "dates_zh": "2025–至今",
       "school": {
@@ -281,6 +345,10 @@
       "degree": {
         "en": "Ph.D. · College of Computer Science and Technology",
         "zh": "博士在读 · 计算机科学与技术学院"
+      },
+      "advisor": {
+        "en": "Advisor: Deng Cai",
+        "zh": "博士导师：Deng Cai"
       }
     },
     {
@@ -293,6 +361,10 @@
       "degree": {
         "en": "Master's studies in Artificial Intelligence · Transitioned to Ph.D. in 2025",
         "zh": "人工智能硕士阶段学习 · 2025 年转入博士阶段"
+      },
+      "advisor": {
+        "en": "Advisor: Boxi Wu",
+        "zh": "硕士导师：Boxi Wu"
       }
     }
   ],
@@ -317,5 +389,7 @@
       "en": "Outstanding Graduate Student",
       "zh": "优秀研究生"
     }
-  ]
+  ],
+  "chinese_name": "姜利范",
+  "scholar": "https://scholar.google.com/citations?user=CHuMUyEAAAAJ&hl=en"
 }

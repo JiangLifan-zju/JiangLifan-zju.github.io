@@ -147,10 +147,6 @@
       "figure_label": {
         "en": "Training & inference · Figure 3",
         "zh": "训练与推理流程 · 图 3"
-      },
-      "contribution": {
-        "en": "Sole first author",
-        "zh": "独立第一作者"
       }
     },
     {
@@ -215,6 +211,10 @@
         "Xiaoxue Ren": "https://openreview.net/profile?id=~Xiaoxue_Ren1",
         "Xiaofei He": "https://openreview.net/profile?id=~Xiaofei_He2",
         "Dehai Zhao": "https://openreview.net/profile?id=~Dehai_Zhao2"
+      },
+      "contribution": {
+        "en": "Project Lead",
+        "zh": "项目负责人"
       }
     },
     {

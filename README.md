@@ -2,18 +2,6 @@
 
 中英双语个人学术主页，适用于 GitHub Pages。无需 Node.js、npm 或任何前端构建工具。
 
-## 本地查看
-
-直接双击 `index.html` 即可查看，语言切换、论文筛选、搜索与图片放大均可使用。
-
-也可在此文件夹运行：
-
-```powershell
-python -m http.server 8000
-```
-
-然后在浏览器打开 `http://localhost:8000`。
-
 ## 发布到 GitHub Pages（网页上传方式）
 
 1. 登录 GitHub 的 **JiangLifan-zju** 账号，新建公开仓库 **JiangLifan-zju.github.io**。如果这个仓库已经存在，使用现有仓库。
@@ -55,42 +43,3 @@ python build_site.py
 - **更新日期**：修改 `updated`。
 
 也可以直接修改 `index.html`，但下次运行 `build_site.py` 会覆盖直接编辑的 HTML，建议优先修改 `content.json`。
-
-## 内容核对记录
-
-- 博士：2025 年入学，目前在读；学校为浙江大学计算机科学与技术学院。
-- SNR-Edit：按本人提供的信息标为 **ACM MM 2026 · Accepted**。代码地址已按当前公开 GitHub 仓库名称更新。
-- MagicID：**ICCV 2025**；作者及共同第一作者标记来自论文原文。
-- VidSketch：按本人确认标为 **Neural Networks 2026**。本人于 2026-10-16 确认是独立第一作者，已移除共同第一作者标记。展示图及作者顺序来自所提供的 PDF；Paper 链接为该工作的 arXiv 预印本。
-- ConsistencyTrack：正式卷期为 **Pattern Recognition 171 (2026), 112225**；2025 年在线发表。主页按正式卷期标为 2026。
-- WorldWeave / One Evaluation Is Enough：标为 **ICLR 2027 · Under review**；完整作者顺序及 OpenReview 个人主页由本人提供。WorldWeave 中 Lifan Jiang 按本人确认添加共同第一作者标记；其余作者不推断贡献标记。One Evaluation Is Enough 的论文链接为本人提供的 OpenReview 页面。
-- 展示图：SNR-Edit 使用第 3 页 Figure 3 方法流程；MagicID 使用第 4 页 Figure 3 偏好数据构建流程；VidSketch 使用第 3 页 Figure 3 训练与推理流程；One Evaluation Is Enough 使用第 3 页 Figure 2 编辑原理示意图。
-- 达迩文、蚂蚁项目及教育经历：根据本人简历整理。获奖名称由本人提供，未添加未知的获奖年份。
-
-主页不包含申请简历全文；公开联系方式为本人指定的邮箱与 GitHub。
-
-## 文件结构
-
-```text
-index.html          静态主页，可直接打开
-styles.css          样式及手机适配
-main.js             语言切换、搜索、筛选与图片放大
-content.json        中英双语内容
-build_site.py       从内容重新生成主页
-assets/portrait.jpg 个人照片
-assets/favicon.svg  网站图标
-assets/papers/      六篇论文展示图
-.nojekyll           GitHub Pages 静态网站标记
-```
-
-设计参考：https://burcywu.github.io/ 。页面代码为本次制作，使用本人提供的照片及论文素材。
-
-## 账号改名后的本地路径
-
-本地源码文件夹仍保留原位置 `outputs/Tankowa.github.io`，不需要为了账号改名而移动文件。网站仓库名称为 `JiangLifan-zju.github.io`，个人网站地址为 `https://jianglifan-zju.github.io/`，展示 README 仓库为 `JiangLifan-zju/JiangLifan-zju`。
-
-## 2026-10-16 内容更正
-
-- 蚂蚁集团实习：2026 年 4 月至今。
-- 浙江大学博士导师：Deng Cai；硕士阶段导师：Boxi Wu。
-- 计划于 2027 年 3 月赴南洋理工大学计算与数据科学学院访问，访问导师 Dacheng Tao。此经历明确标记为计划，未写为已开始。

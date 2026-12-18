@@ -1,5 +1,6 @@
 """Rebuild the static bilingual homepage after editing content.json. Python 3, no dependencies."""
 import json
+import re
 from html import escape as e
 from pathlib import Path
 
@@ -22,7 +23,15 @@ labels = {'Paper': ('Paper', '论文'), 'Code': ('Code', '代码'), 'Project': (
 status = {'accepted': ('Accepted', '已录用'), 'published': ('Published', '已发表'), 'review': ('Under review', '投稿中'), 'submitted': ('Submitted', '已投稿')}
 papers = []
 review_count = sum(p['status'] in ('review', 'submitted') for p in c['publications'])
-for p in c['publications']:
+def publication_sort_key(paper):
+    # Peer-reviewed work precedes active submissions; newest year comes first.
+    priority = {'accepted': 0, 'published': 1, 'review': 2, 'submitted': 3}
+    state = paper['status']
+    year = re.search(r'\b(?:19|20)\d{2}\b', paper['venue'])
+    group = 0 if state in ('accepted', 'published') else 1
+    return group, -int(year.group()) if year else 0, priority[state]
+
+for p in sorted(c['publications'], key=publication_sort_key):
     authors = []
     for name in p['authors']:
         author = e(name)

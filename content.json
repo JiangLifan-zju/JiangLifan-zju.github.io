@@ -4,8 +4,8 @@
   "github": "https://github.com/JiangLifan-zju",
   "portrait": "assets/portrait.jpg",
   "updated": {
-    "en": "October 2026",
-    "zh": "2026 年 10 月"
+    "en": "December 2026",
+    "zh": "2026 年 12 月"
   },
   "role": {
     "en": "Ph.D. Student · Zhejiang University",
@@ -180,48 +180,10 @@
       "ranking": "JCR Q1"
     },
     {
-      "id": "worldweave",
-      "title": "WorldWeave: Growing Persistent Geometric Worlds for Video Generation",
-      "venue": "ICLR 2027",
-      "status": "review",
-      "authors": [
-        "Yifan Huang",
-        "Lifan Jiang",
-        "Qingyue Hao",
-        "Cheng Chen",
-        "Boxi Wu",
-        "Xiaoxue Ren",
-        "Xiaofei He",
-        "Dehai Zhao"
-      ],
-      "equal": [
-        "Lifan Jiang"
-      ],
-      "summary": {
-        "en": "An expandable 3D world combines diffusion-based terrain completion and agent-guided planning, preserving geometric memory across camera trajectories and revisits.",
-        "zh": "结合扩散式地形补全与智能体规划构建可扩展三维世界，在不同相机轨迹与重复访问中保持几何记忆。"
-      },
-      "links": [],
-      "author_profiles": {
-        "Yifan Huang": "https://openreview.net/profile?id=~Huang_Yifan1",
-        "Lifan Jiang": "https://openreview.net/profile?id=~Lifan_Jiang1",
-        "Qingyue Hao": "https://openreview.net/profile?id=~Qingyue_Hao1",
-        "Cheng Chen": "https://openreview.net/profile?id=~Cheng_Chen78",
-        "Boxi Wu": "https://openreview.net/profile?id=~Boxi_Wu1",
-        "Xiaoxue Ren": "https://openreview.net/profile?id=~Xiaoxue_Ren1",
-        "Xiaofei He": "https://openreview.net/profile?id=~Xiaofei_He2",
-        "Dehai Zhao": "https://openreview.net/profile?id=~Dehai_Zhao2"
-      },
-      "contribution": {
-        "en": "Project Lead",
-        "zh": "项目负责人"
-      }
-    },
-    {
       "id": "one-evaluation",
       "title": "One Evaluation Is Enough: Inversion-Free Image Editing with Trajectory Correction",
       "venue": "ICLR 2027",
-      "status": "review",
+      "status": "accepted",
       "authors": [
         "Lifan Jiang",
         "Taiyang Chen",
@@ -259,6 +221,109 @@
         "Dehai Zhao": "https://openreview.net/profile?id=~Dehai_Zhao2",
         "Deng Cai": "https://openreview.net/profile?id=~Deng_Cai4",
         "Boxi Wu": "https://openreview.net/profile?id=~Boxi_Wu1"
+      }
+    },
+    {
+      "id": "worldweave",
+      "title": "WorldWeave: Growing Persistent Geometric Worlds for Video Generation",
+      "venue": "ICML 2027",
+      "status": "submitted",
+      "authors": [
+        "Yifan Huang",
+        "Lifan Jiang",
+        "Qingyue Hao",
+        "Cheng Chen",
+        "Boxi Wu",
+        "Xiaoxue Ren",
+        "Xiaofei He",
+        "Dehai Zhao"
+      ],
+      "equal": [
+        "Lifan Jiang"
+      ],
+      "summary": {
+        "en": "An expandable 3D world combines diffusion-based terrain completion and agent-guided planning, preserving geometric memory across camera trajectories and revisits.",
+        "zh": "结合扩散式地形补全与智能体规划构建可扩展三维世界，在不同相机轨迹与重复访问中保持几何记忆。"
+      },
+      "links": [],
+      "author_profiles": {
+        "Yifan Huang": "https://openreview.net/profile?id=~Huang_Yifan1",
+        "Lifan Jiang": "https://openreview.net/profile?id=~Lifan_Jiang1",
+        "Qingyue Hao": "https://openreview.net/profile?id=~Qingyue_Hao1",
+        "Cheng Chen": "https://openreview.net/profile?id=~Cheng_Chen78",
+        "Boxi Wu": "https://openreview.net/profile?id=~Boxi_Wu1",
+        "Xiaoxue Ren": "https://openreview.net/profile?id=~Xiaoxue_Ren1",
+        "Xiaofei He": "https://openreview.net/profile?id=~Xiaofei_He2",
+        "Dehai Zhao": "https://openreview.net/profile?id=~Dehai_Zhao2"
+      },
+      "contribution": {
+        "en": "Project Lead",
+        "zh": "项目负责人"
+      }
+    },
+    {
+      "id": "dualcast",
+      "title": "DualCast: Dual-Image Conditioned Diffusion Transformers for Digital Human E-Commerce Video Generation",
+      "authors": [
+        "Lifan Jiang",
+        "Yibo Zhao",
+        "Senlin cheng",
+        "Bolei Xu",
+        "XIAOBO LI",
+        "Can Ye",
+        "Dehai Zhao",
+        "Deng Cai",
+        "Boxi Wu"
+      ],
+      "summary": {
+        "en": "Role-aware dual-image conditioning separates product and presenter references, with region-weighted supervision to preserve their appearance in e-commerce videos.",
+        "zh": "通过角色感知的双图条件注入与区域加权监督，在电商视频生成中保持商品外观和人物身份一致性。"
+      },
+      "venue": "CVPR 2027",
+      "status": "review",
+      "equal": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.05825"
+        }
+      ],
+      "figure": "assets/papers/dualcast-pipeline.webp",
+      "figure_label": {
+        "en": "Method pipeline · Figure 2",
+        "zh": "方法流程图 · 图 2"
+      }
+    },
+    {
+      "id": "gameweaver",
+      "title": "GameWeaver: Joint Video–Camera Diffusion for Automated Game World-Model Data Production",
+      "authors": [
+        "Lifan Jiang",
+        "Yifan Huang",
+        "Jixuan Zhang",
+        "Peifeng Wang",
+        "Yuying Ma",
+        "Dehai Zhao",
+        "Deng Cai",
+        "Boxi Wu"
+      ],
+      "summary": {
+        "en": "A unified dual-stream diffusion Transformer jointly models RGB video and camera geometry for pose estimation, camera-controlled generation, and paired video–camera data production.",
+        "zh": "通过统一双流扩散 Transformer 联合建模 RGB 视频与相机几何，支持位姿估计、相机控制视频生成及视频与相机数据的自动生产。"
+      },
+      "venue": "CVPR 2027",
+      "status": "review",
+      "equal": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33734"
+        }
+      ],
+      "figure": "assets/papers/gameweaver-pipeline.webp",
+      "figure_label": {
+        "en": "Method pipeline · Figure 2",
+        "zh": "方法流程图 · 图 2"
       }
     }
   ],
